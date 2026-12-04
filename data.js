@@ -184,16 +184,24 @@ window.TRIP = {
     },
     {
       date: "2026-12-23", title: "USJ Day! 🎢", scene: "osaka", weather: ["osaka"],
-      before: { who: "USJ crew", do: ["Out the door by ~7:15am (check vs gate time)", "Check tonight's show times in the USJ app"], bring: ["Matt: everyone's tickets (Klook app)", "Power banks (the USJ app drains phones)"] },
+      before: { who: "USJ crew", do: ["Pack an overnight bag for 2 nights, THEN big bags to FamilyMart by ~8:00", "Out the door ~8:15", "Check tonight's show times in the USJ app"], bring: ["Big bags to the konbini (cash)", "Matt: everyone's tickets (Klook app)", "Power banks (the USJ app drains phones)"] },
       cards: [
         {
           name: "USJ crew", people: ["darryl", "josie", "matt", "chloe", "choleh"],
           activities: [
-            { time: "Before opening", title: "Universal Studios Japan", note: "Express Pass + Super Nintendo World timed entry", ticket: "Matt has everyone's tickets (Klook app)", place: "Universal Studios Japan, Osaka", train: ["JR Osaka Loop Line + JR Yumesaki Line · Change at Nishikujo → Universal City"] },
-            { time: "Afternoon", title: "Split up by ride preference", note: "Regroup at set times" },
+            { time: "~7:30–8:00am", title: "Send the big bags to Tokyo (Yamato)", note: "FamilyMart Kitatsumori 3-chome (24 hrs). Slip: ヤマト運輸 文京音羽営業所止め (Bunkyo Otowa office, code 020213), recipient Darryl. ~¥3,060 per 160 cm bag, cash. Keep the customer copies (tracking numbers)", place: "FamilyMart Kitatsumori 3-chome, 3-1-43 Kitatsumori, Nishinari-ku, Osaka" },
+            { time: "~8:15am", title: "Leave the villa → Universal Studios Japan (~9:00)", note: "No rope drop needed: our Express Pass times are fixed", ticket: "Matt has everyone's tickets (Klook app)", place: "Universal Studios Japan, Osaka", train: ["JR Osaka Loop Line + JR Yumesaki Line · Change at Nishikujo → Universal City"] },
+            { time: "10:30am", title: "Flight of the Hippogriff (Express)", note: "Harry Potter area, at the back of the park" },
+            { time: "12:30pm", title: "Minion Blast (Express)", note: "Minion Park" },
+            { time: "3:00–4:00pm", title: "Super Nintendo World (Express)", note: "Mario Kart 3:00, Yoshi 3:30, Mine Cart 4:00" },
+            { time: "In between", title: "Split up by ride preference", note: "Regroup for the fixed times. Express any time: Forbidden Journey, Choice A (Hollywood Dream, Minion Mayhem or Flying Dinosaur), Choice B (JAWS or Jurassic Park)" },
             { time: "Evening", title: "USJ night show", note: "Times posted the week before" },
           ],
-          tips: ["Christmas week = huge crowds. Single-rider lines save a lot of time."],
+          tips: [
+            "Everyone packs an overnight bag for 2 nights (23 + 24 Dec): the big bags go ahead to Tokyo today (Yamato says allow 2 days).",
+            "Bag backup: split across two FamilyMarts, or a Yamato pickup from the villa.",
+            "Christmas week = huge crowds. Single-rider lines save a lot of time.",
+          ],
           meals: [
             { meal: "Breakfast", what: "Konbini on the way to USJ" },
             { meal: "Lunch", what: "Kinopio's Cafe or Louie's NY Pizza", detail: "In the park, no booking" },
@@ -203,6 +211,7 @@ window.TRIP = {
         {
           name: "Mum & Dad", people: ["mum", "dad"],
           activities: [
+            { time: "~7:30–8:00am", title: "Big bags to FamilyMart with everyone", note: "Pack an overnight bag for 2 nights first" },
             { time: "All day", title: "Free day" },
             { time: "by 9:15pm", title: "Meet everyone at TAKOPA", note: "Universal CityWalk 4F", place: "Universal CityWalk Osaka" },
           ],
@@ -214,17 +223,16 @@ window.TRIP = {
     },
     {
       date: "2026-12-24", title: "Osaka and King Crab 🦀", scene: "osaka", weather: ["osaka"],
-      before: { who: "Everyone", do: ["Pack an overnight bag for today/tomorrow, THEN send the big bags to the Otowa Yamato Transport Centre from a konbini"], bring: ["Big bags to the konbini"] },
+      before: { who: "Everyone", do: ["Nothing to send today: big bags went 23 Dec", "Keep the Yamato customer copies safe for tomorrow's pickup"], bring: ["Yamato customer copies (tracking numbers)"] },
       cards: [{
         name: "Everyone", people: ["mum", "dad", "darryl", "josie", "matt", "chloe", "choleh"],
         activities: [
-          { time: "Morning", title: "Slow morning after USJ", note: "Sleep in, late breakfast. Head out ~11:30" },
-          { time: "By ~10am", title: "Send the big bags to Tokyo (Yamato)", note: "FamilyMart Kitatsumori 3-chome. ~¥3,060 a bag, cash. Keep the customer copies (tracking numbers)", place: "FamilyMart Kitatsumori 3-chome, 3-1-43 Kitatsumori, Nishinari-ku, Osaka" },
+          { time: "Morning", title: "Slow morning after USJ", note: "Sleep in, late breakfast. Head out ~11:30 (big bags already sent yesterday)" },
           { time: "Afternoon", title: "Dotonbori stroll + shopping → Doguyasuji → Shinsekai at dusk", note: "Sakaisuji line Nippombashi → Ebisucho (2 stops), then rest at the villa", place: "Dotonbori, Osaka" },
           { time: "7:30pm", title: "King crab buffet", note: "Soshite Kani Shinsaibashi. Booked, pay at the restaurant", place: "Soshite Kani Shinsaibashi" },
         ],
         tips: [
-          "Everyone packs an overnight bag: the big bags go ahead to Tokyo.",
+          "Overnight bags only today: the big bags went to Yamato yesterday (23 Dec).",
           "Christmas Eve is Japan's big date night: busy everywhere.",
         ],
         meals: [
@@ -480,7 +488,7 @@ window.TRIP.itineraries = [
         label: "Osaka → Tokyo (family bags)",
         carrier: "Yamato TA-Q-BIN",
         groupIds: ["darryl-josie", "mum-dad", "matt-chloe"],
-        sent: "24 Dec",
+        sent: "23 Dec",
         expected: "25 Dec",
       },
     ],
@@ -754,7 +762,7 @@ window.TRIP.itineraries = [
         label: "Osaka → Tokyo (shared family bags)",
         carrier: "Yamato TA-Q-BIN",
         groupIds: ["matt-chloe", "darryl-josie"],
-        sent: "24 Dec",
+        sent: "23 Dec",
         expected: "25 Dec",
       },
     ],
