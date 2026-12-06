@@ -156,21 +156,22 @@ window.TRIP = {
     },
     {
       date: "2026-12-22", title: "Hiroshima Daytrip 🕊️", scene: "hiroshima", weather: ["hiroshima", "osaka"],
-      before: { who: "Hiroshima crew", do: ["Leave the villa ~7:00am", "At Shin-Osaka, collect ONLY the Nozomi 1 tickets. Collect the return (Nozomi 56) tickets at Hiroshima Stn later"], bring: ["Shinkansen tickets for 5 (Darryl has tickets)"] },
+      before: { who: "Hiroshima crew", do: ["Leave the villa ~7:00am", "At Shin-Osaka, collect ONLY the Nozomi 1 tickets. Collect the return (Nozomi 56) tickets at Hiroshima Stn later"], bring: ["Shinkansen tickets for 5 (Darryl has tickets)", "Cash: ¥12,500 for the Miyajima boat + ~¥900 for the museum"] },
       cards: [
         {
           name: "Hiroshima crew", people: ["darryl", "josie", "mum", "dad", "choleh"],
           activities: [
             { time: "~7:00am", title: "Leave the villa for the Shinkansen", note: "Collect only these outbound tickets at Shin-Osaka. Leave the return ones until Hiroshima: they can be changed free in the smartEX app until printed", train: ["Sanyo Shinkansen Line · Nozomi 1 · Shin-Osaka 8:24am → Hiroshima 9:49am · Car 4, seats 5-A to 5-E"] },
-            { time: "~10:15am", title: "Peace Park + Museum", note: "Walk in, no booking needed. Buy at the counter (open 8:30am–4:30pm). Bring cash: ~¥200 adult, ¥100 Choleh", place: "Hiroshima Peace Memorial Museum" },
-            { time: "2:00pm", title: "Boat from Peace Park to Miyajima", note: "World Heritage Sea Route from Motoyasu Pier (backup 2:30pm). Pay at the pier office, arrive 15 min early", place: "Motoyasu Pier, Hiroshima" },
+            { time: "~10:15am", title: "Peace Park + Museum", note: "Until ~12:30pm. Museum ~1.5–2 hrs, then the park, ending at the A-Bomb Dome next to the boat pier. Walk in, no booking needed. Buy at the counter (open 8:30am–4:30pm). Bring cash: ~¥200 adult, ¥100 Choleh", place: "Hiroshima Peace Memorial Museum" },
+            { time: "1:00pm", title: "Boat from Peace Park to Miyajima", note: "BOOKED for 5 under Darryl's name. Be at the ticket counter by 12:45pm, give the name, pay ¥12,500 cash. 45 min ride, arrives 1:45pm. If the tide cancels it: tram to Hiroshima Stn, JR to Miyajimaguchi + ferry", place: "Motoyasu Pier, Hiroshima" },
+            { time: "1:45pm", title: "Miyajima: lunch, Itsukushima Shrine, floating torii", note: "~3 hrs on the island. Lunch first on Omotesando, then the shrine. Sunset ~5pm", place: "Miyajima Itsukushima Shrine" },
             { time: "~5:00pm", title: "Leave Miyajima", note: "JR ferry + JR back to Hiroshima Stn, collect the return tickets, then Shinkansen. USJ tomorrow", place: "Miyajima Itsukushima Shrine", train: ["JR ferry + JR Sanyo Line · Miyajima → Miyajimaguchi → Hiroshima · Ferry every ~15 min, no booking, Suica OK"] },
             { time: "6:43pm", title: "Shinkansen back to Shin-Osaka", note: "Reserved seats for 5", train: ["Sanyo Shinkansen Line · Nozomi 56 · Hiroshima 6:43pm → Shin-Osaka 8:04pm · Car 4, seats 19-A to 19-E"] },
           ],
           meals: [
             { meal: "Breakfast", what: "Konbini or Shin-Osaka station" },
-            { meal: "Lunch", what: "Okonomimura, Hiroshima", detail: "Walk-in", place: "Okonomimura Hiroshima" },
-            { meal: "Dinner", what: "Ekiben on the way back", detail: "Or something easy near the villa" },
+            { meal: "Lunch", what: "On Miyajima, ~1:45pm", detail: "Anago-meshi (grilled eel on rice) or Omotesando street food: grilled oysters, momiji manju. Late lunch, so grab a konbini snack before the museum" },
+            { meal: "Dinner", what: "Okonomiyaki near Hiroshima Stn if time allows", detail: "Otherwise ekiben on the Shinkansen" },
           ],
           tips: [
             "Christmas week can mean a museum entry queue. Check the live entrance camera from the Shinkansen before you arrive: https://hpmmuseum.jp/modules/info/index.php?action=PageView&page_id=443&lang=eng",
