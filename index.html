@@ -790,6 +790,11 @@
     return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  /* A web link in already-escaped tip text becomes a short tappable "Open page ↗" link. */
+  function linkify(s) {
+    return s.replace(/https:\/\/[^\s<]+/g, function (u) { return '<a target="_blank" rel="noopener" href="' + u + '">Open page ↗</a>'; });
+  }
+
   /* Stick figures. Everyone shares one body; only the hair (and size for Choleh) changes.
      "lines" means the hair is drawn as strokes of that thickness instead of a filled shape.
      "under" / "extra" are extra drawings for that person, placed under / on top of the hair. */
@@ -964,7 +969,7 @@
   function groupPanel(card, i, date, showOrigin) {
     var origin = "";
     var tips = card.tips && card.tips.length
-      ? '<div class="tips">' + card.tips.map(function (t) { return '<div class="extra">' + esc(t) + '</div>'; }).join("") + '</div>'
+      ? '<div class="tips">' + card.tips.map(function (t) { return '<div class="extra">' + linkify(esc(t)) + '</div>'; }).join("") + '</div>'
       : "";
     return '<div class="panel">' + figuresRow(card) +
       '<article class="card' + (i % 2 ? " card-md" : "") + '"><h2>' + esc(card.name) +

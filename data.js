@@ -162,7 +162,7 @@ window.TRIP = {
           name: "Hiroshima crew", people: ["darryl", "josie", "mum", "dad", "choleh"],
           activities: [
             { time: "~7:00am", title: "Leave the villa for the Shinkansen", note: "Collect only these outbound tickets at Shin-Osaka. Leave the return ones until Hiroshima: they can be changed free in the smartEX app until printed", train: ["Sanyo Shinkansen Line · Nozomi 1 · Shin-Osaka 8:24am → Hiroshima 9:49am · Car 4, seats 5-A to 5-E"] },
-            { time: "Midday", title: "Peace Park + Museum", place: "Hiroshima Peace Memorial Museum" },
+            { time: "~10:15am", title: "Peace Park + Museum", note: "Walk in, no booking needed. Buy at the counter (open 8:30am–4:30pm). Bring cash: ~¥200 adult, ¥100 Choleh", place: "Hiroshima Peace Memorial Museum" },
             { time: "2:00pm", title: "Boat from Peace Park to Miyajima", note: "World Heritage Sea Route from Motoyasu Pier (backup 2:30pm). Pay at the pier office, arrive 15 min early", place: "Motoyasu Pier, Hiroshima" },
             { time: "~5:00pm", title: "Leave Miyajima", note: "JR ferry + JR back to Hiroshima Stn, collect the return tickets, then Shinkansen. USJ tomorrow", place: "Miyajima Itsukushima Shrine", train: ["JR ferry + JR Sanyo Line · Miyajima → Miyajimaguchi → Hiroshima · Ferry every ~15 min, no booking, Suica OK"] },
             { time: "6:43pm", title: "Shinkansen back to Shin-Osaka", note: "Reserved seats for 5", train: ["Sanyo Shinkansen Line · Nozomi 56 · Hiroshima 6:43pm → Shin-Osaka 8:04pm · Car 4, seats 19-A to 19-E"] },
@@ -171,6 +171,9 @@ window.TRIP = {
             { meal: "Breakfast", what: "Konbini or Shin-Osaka station" },
             { meal: "Lunch", what: "Okonomimura, Hiroshima", detail: "Walk-in", place: "Okonomimura Hiroshima" },
             { meal: "Dinner", what: "Ekiben on the way back", detail: "Or something easy near the villa" },
+          ],
+          tips: [
+            "Christmas week can mean a museum entry queue. Check the live entrance camera from the Shinkansen before you arrive: https://hpmmuseum.jp/modules/info/index.php?action=PageView&page_id=443&lang=eng",
           ],
         },
         {
