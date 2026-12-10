@@ -115,7 +115,7 @@ window.TRIP = {
           ],
         },
         {
-          name: "Mum & Dad", people: ["mum", "dad"],
+          name: "Mum & Dad", people: ["mum", "dad", "choleh"],
           activities: [
             { time: "Today", title: "Arrive at the Osaka villa", place: "3-5 Naniwanishi, Naniwa-ku, Osaka" },
             { time: "Evening", title: "Dinner with Darryl & Josie", place: "Shinsekai, Osaka" },
@@ -291,6 +291,8 @@ window.TRIP = {
         name: "Everyone", people: ["mum", "dad", "darryl", "josie", "matt", "chloe", "choleh"],
         activities: [
           { time: "Morning", title: "Takeshita Street before 10am → Meiji Jingu / Yoyogi Park", note: "Cas:pace at the end of Takeshita St", place: "Takeshita Street, Harajuku" },
+          { time: "11:00am", title: "Walk to Shibuya → Tower Records (Darryl & Josie)", note: "~15 min walk from Yoyogi. Store opens 11am (check year-end hours). Everyone else: Shibuya Crossing, Hachiko, Miyashita Park next door", place: "Tower Records Shibuya" },
+          { time: "12:00pm", title: "Regroup at Hachiko → Shinjuku for lunch", place: "Hachiko Statue, Shibuya", train: ["JR Yamanote Line · Shibuya → Shinjuku"] },
           { time: "2:30pm", title: "Chopstick-making workshop", note: "ZEN Chopsticks, Nishi-Shinjuku 10F. Arrive by 2:20pm, cashless", ticket: "Darryl has the voucher (Klook app)", place: "Shinjuku West Square Building, 7-4-5 Nishishinjuku" },
           { time: "Late afternoon", title: "Pokémon Center Mega Tokyo", place: "Pokemon Center Mega Tokyo Ikebukuro", train: ["JR Yamanote Line · Shinjuku → Ikebukuro"] },
           { time: "6:00pm", title: "Unagi Hashimoto", note: "Booked. Pay at the restaurant", place: "Unagi Hashimoto Edogawabashi" },
