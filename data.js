@@ -25,7 +25,7 @@ window.TRIP = {
   days: [
     {
       date: "2026-12-16", title: "Off We Go! ✈️", scene: "air", weather: ["melbourne", "hongkong"],
-      before: { who: "Darryl & Josie", do: ["Fill in Visit Japan Web (immigration + customs QR codes)", "Leave for the airport by ~9:15am (check)"], bring: ["Passports", "Power bank + chargers in carry-on", "Japan plug adapter (Type A)"] },
+      before: { who: "Darryl & Josie", do: ["Fill in Visit Japan Web (immigration + customs QR codes)", "Leave for the airport by ~9:15am (check)"], bring: ["Passports", "Power bank + chargers in carry-on", "Japan plug adapter (Type A)", "🔖 Blank notebook for station stamps"] },
       cards: [{
         name: "Darryl & Josie", people: ["darryl", "josie"],
         activities: [
@@ -64,7 +64,7 @@ window.TRIP = {
       cards: [{
         name: "Darryl & Josie", people: ["darryl", "josie"],
         activities: [
-          { time: "~7:00am", title: "Kiyomizu-dera at sunrise", note: "Leave the hotel ~6:25. Then Sannenzaka + Ninenzaka", place: "Kiyomizu-dera, Kyoto" },
+          { time: "~7:00am", title: "Kiyomizu-dera at sunrise", note: "Leave the hotel ~6:25. Then Sannenzaka + Ninenzaka. 🔖 Buy our goshuin (temple seal) book", place: "Kiyomizu-dera, Kyoto" },
           { time: "10:00am", title: "Kennin-ji", note: "Opens 10am", place: "Kennin-ji, Kyoto" },
           { time: "~11:00am", title: "Soba lunch on Hanamikoji St → Yasaka Shrine → Chion-in", note: "Then rest at the hotel ~2–4pm", place: "Yasaka Shrine, Kyoto" },
           { time: "6:30pm", title: "Josie's secret birthday dinner 🤫", note: "Secret location. Darryl's leading the way" },
@@ -164,7 +164,7 @@ window.TRIP = {
             { time: "~7:00am", title: "Leave the villa for the Shinkansen", note: "Collect only these outbound tickets at Shin-Osaka. Leave the return ones until Hiroshima: they can be changed free in the smartEX app until printed", train: ["Sanyo Shinkansen Line · Nozomi 1 · Shin-Osaka 8:24am → Hiroshima 9:49am · Car 4, seats 5-A to 5-E"] },
             { time: "~10:15am", title: "Peace Park + Museum", note: "Until ~12:30pm. Museum ~1.5–2 hrs, then the park, ending at the A-Bomb Dome next to the boat pier. Walk in, no booking needed. Buy at the counter (open 8:30am–4:30pm). Bring cash: ~¥200 adult, ¥100 Choleh", place: "Hiroshima Peace Memorial Museum" },
             { time: "1:00pm", title: "Boat from Peace Park to Miyajima", note: "BOOKED for 5 under Darryl's name. Be at the ticket counter by 12:45pm, give the name, pay ¥12,500 cash. 45 min ride, arrives 1:45pm. If the tide cancels it: tram to Hiroshima Stn, JR to Miyajimaguchi + ferry", place: "Motoyasu Pier, Hiroshima" },
-            { time: "1:45pm", title: "Miyajima: lunch, Itsukushima Shrine, floating torii", note: "~3 hrs on the island. Lunch first on Omotesando, then the shrine. Sunset ~5pm", place: "Miyajima Itsukushima Shrine" },
+            { time: "1:45pm", title: "Miyajima: lunch, Itsukushima Shrine, floating torii", note: "~3 hrs on the island. Lunch first on Omotesando, then the shrine. Sunset ~5pm. 🔖 Shrine seal + Miyajimaguchi station stamp", place: "Miyajima Itsukushima Shrine" },
             { time: "~5:00pm", title: "Leave Miyajima", note: "JR ferry + JR back to Hiroshima Stn, collect the return tickets, then Shinkansen. USJ tomorrow", place: "Miyajima Itsukushima Shrine", train: ["JR ferry + JR Sanyo Line · Miyajima → Miyajimaguchi → Hiroshima · Ferry every ~15 min, no booking, Suica OK"] },
             { time: "6:43pm", title: "Shinkansen back to Shin-Osaka", note: "Reserved seats for 5", train: ["Sanyo Shinkansen Line · Nozomi 56 · Hiroshima 6:43pm → Shin-Osaka 8:04pm · Car 4, seats 19-A to 19-E"] },
           ],
@@ -232,7 +232,7 @@ window.TRIP = {
         name: "Everyone", people: ["mum", "dad", "darryl", "josie", "matt", "chloe", "choleh"],
         activities: [
           { time: "Morning", title: "Slow morning after USJ", note: "Sleep in, late breakfast. Head out ~11:30 (big bags already sent yesterday)" },
-          { time: "Afternoon", title: "Dotonbori stroll + shopping → Doguyasuji → Shinsekai at dusk", note: "Sakaisuji line Nippombashi → Ebisucho (2 stops), then rest at the villa", place: "Dotonbori, Osaka" },
+          { time: "Afternoon", title: "Dotonbori stroll + shopping → Doguyasuji → Shinsekai at dusk", note: "Sakaisuji line Nippombashi → Ebisucho (2 stops), then rest at the villa. 🔖 FamilyMart socks + magnets for friends", place: "Dotonbori, Osaka" },
           { time: "7:30pm", title: "King crab buffet", note: "Soshite Kani Shinsaibashi. Booked, pay at the restaurant", place: "Soshite Kani Shinsaibashi" },
         ],
         tips: [
@@ -268,12 +268,12 @@ window.TRIP = {
     },
     {
       date: "2026-12-26", title: "Exploration and Relax Day 🚶", scene: "tokyo", weather: ["tokyo"],
-      before: { who: "Everyone", do: ["Pick Kichijoji or Shimokitazawa", "(Darryl & Josie) Buy Josie's snow boots (she wears them on the 30 Dec flight, so they don't eat JAL's 20 kg)"], bring: ["Cash for swan boats (~¥700)"] },
+      before: { who: "Everyone", do: ["Pick Kichijoji, Shimokitazawa or Kappabashi", "(Darryl & Josie) Buy Josie's snow boots (she wears them on the 30 Dec flight, so they stay out of the suitcase)"], bring: ["Cash for swan boats (~¥700)"] },
       cards: [{
         name: "Everyone", people: ["mum", "dad", "darryl", "josie", "matt", "chloe", "choleh"],
         activities: [
-          { time: "Morning", title: "Free wander: Kichijoji or Shimokitazawa", note: "Pick on the day. Kichijoji: Inokashira Park, swan boats ~¥700/30 min", place: "Kichijoji Station", train: ["JR Chuo Line · Iidabashi → Kichijoji"] },
-          { time: "~4:30pm", title: "Train to Nakano", train: ["JR Chuo Line · Kichijoji → Nakano · Aim to leave by ~4:30pm"] },
+          { time: "Morning", title: "Free wander: Kichijoji, Shimokitazawa or Kappabashi", note: "Pick on the day. Kichijoji: Inokashira Park, swan boats ~¥700/30 min. Kappabashi: kitchenware street, go early (shops ~10am–5pm)", place: "Kichijoji Station", train: ["JR Chuo Line · Iidabashi → Kichijoji", "Toei Oedo Line + Ginza Line · Iidabashi → Tawaramachi · For Kappabashi. Change at Ueno-okachimachi / Ueno-hirokoji"] },
+          { time: "~4:30pm", title: "Train to Nakano", train: ["JR Chuo Line · Kichijoji → Nakano · Aim to leave by ~4:30pm", "Ginza Line + JR Chuo Line · Tawaramachi → Nakano · From Kappabashi. Change at Kanda"] },
           { time: "~5:00pm", title: "Nakano Broadway", note: "Many shops close ~8pm. Darryl to buy Matt's birthday gift here", place: "Nakano Broadway" },
           { time: "Evening", title: "Tocho observation deck night view", note: "After sushi dinner. Check evening + year-end hours", place: "Tokyo Metropolitan Government Building", train: ["JR Chuo Line · Nakano → Shinjuku · Then walk to Tocho", "Toei Oedo Line · Tochomae → Iidabashi · Home"] },
         ],
@@ -313,7 +313,7 @@ window.TRIP = {
         activities: [
           { time: "Morning", title: "Toyosu: Senkyaku Banrai brunch", note: "Yurakucho line direct from the house", place: "Senkyaku Banrai Toyosu", train: ["Tokyo Metro Yurakucho Line · Edogawabashi → Toyosu · Direct, no change"] },
           { time: "12:30pm", title: "teamLab Planets", note: "Wear trousers that roll up to the knee: you walk through water", ticket: "Darryl has the QR (appears after midnight)", place: "teamLab Planets Tokyo" },
-          { time: "3:30pm", title: "Tokyo Skytree", note: "Sunset ~4:30pm", ticket: "Booked under Darryl", place: "Tokyo Skytree" },
+          { time: "3:30pm", title: "Tokyo Skytree", note: "Sunset ~4:30pm. 🔖 Free layered Hokusai stamp card: Floors 450, 345 + 5F exit", ticket: "Booked under Darryl", place: "Tokyo Skytree" },
           { time: "Evening", title: "Senso-ji at night", note: "~20 min walk from Skytree", place: "Senso-ji, Asakusa" },
         ],
         meals: [
@@ -351,7 +351,7 @@ window.TRIP = {
           { time: "2:30pm", title: "Limousine bus → Haneda T1", note: "Arrives ~3:55pm", train: ["Limousine bus · Studio 2:30pm → Haneda T1 ~3:55pm"] },
           { time: "6:35pm", title: "Fly Haneda → Sapporo", note: "JL527, lands 8:10pm. Then the airport bus to Odori Park" },
         ],
-        tips: ["Hardest day. JAL: 20 kg checked TOTAL per person + 10 kg carry-on, so heavy shopping goes in the carry-on."],
+        tips: ["Hardest day. JAL: 2 checked bags × 23 kg per person + 10 kg carry-on."],
         meals: [
           { meal: "Breakfast", what: "Konbini", detail: "Out the door by ~7:45" },
           { meal: "Lunch", what: "At the studio" },
@@ -369,7 +369,7 @@ window.TRIP = {
         activities: [
           { time: "Morning", title: "Nijo Market", place: "Nijo Market, Sapporo" },
           { time: "Afternoon", title: "TV Tower + clock tower + Pokémon Center", place: "Sapporo TV Tower" },
-          { time: "Night", title: "Hokkaido Jingu for midnight ⛩️", note: "Subway likely not running late: ~40 min walk back", place: "Hokkaido Jingu", train: ["Tozai Line · Odori → Maruyama-koen · Walk back after midnight (~40 min)"] },
+          { time: "Night", title: "Hokkaido Jingu for midnight ⛩️", note: "Subway likely not running late: ~40 min walk back. 🔖 Last shrine seal, if the counter is open", place: "Hokkaido Jingu", train: ["Tozai Line · Odori → Maruyama-koen · Walk back after midnight (~40 min)"] },
         ],
         meals: [
           { meal: "Breakfast", what: "Kaisendon at Donburi Chaya", detail: "Late brekky, Nijo Market, cards OK, check NYE hours. Backup: Keiran", place: "Donburi Chaya Nijo Market" },
@@ -405,7 +405,7 @@ window.TRIP = {
         activities: [
           { time: "~5:30am", title: "Leave the hotel", note: "Check the first train/bus to the airport. This may be the one taxi", train: ["JR Rapid Airport · Sapporo → New Chitose Airport · Check the first train (flight 7:45am): may need a taxi"] },
           { time: "7:45am", title: "Fly Sapporo → Haneda", note: "JL500, lands 9:30am" },
-          { time: "Midday", title: "Haneda Airport Garden", note: "Shops + hot-spring bath. Store bags" },
+          { time: "Midday", title: "Haneda Airport Garden", note: "Shops + hot-spring bath. Store bags. 🔖 Boxed sweets for groups. Declare food + wooden items (chopsticks) in Melbourne" },
           { time: "6:00pm", title: "Fly Haneda → Beijing", note: "CA168, lands 9:20pm" },
         ],
         tips: ["2 Jan is a peak travel day."],
