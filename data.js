@@ -29,9 +29,9 @@ window.TRIP = {
       cards: [{
         name: "Darryl & Josie", people: ["darryl", "josie"],
         activities: [
-          { time: "12:35pm", title: "Fly Melbourne → Hong Kong", note: "HX036, lands 7:05pm" },
-          { time: "Evening", title: "Layover at Hong Kong Airport", note: "7 hrs airside. Optional paid lounge with a shower" },
-          { time: "2:00am", title: "Fly Hong Kong → Narita", note: "HX606, red-eye" },
+          { time: "1:00pm", title: "Fly Melbourne → Hong Kong", note: "HX036, lands 7:40pm" },
+          { time: "Evening", title: "Layover at Hong Kong Airport", note: "~6 hrs airside. Optional paid lounge with a shower" },
+          { time: "1:50am", title: "Fly Hong Kong → Narita", note: "HX606, red-eye" },
         ],
         meals: [
           { meal: "Breakfast", what: "At home in Melbourne" },
@@ -46,7 +46,7 @@ window.TRIP = {
       cards: [{
         name: "Darryl & Josie", people: ["darryl", "josie"],
         activities: [
-          { time: "7:10am", title: "Land at Narita", ticket: "N'EX: Darryl has the QR (JR-EAST email). Collect at the JR machine before boarding", note: "Buy a Welcome Suica card (Samsung can't do mobile Suica), then N'EX to Tokyo and the Nozomi to Kyoto (~3.5–4 hrs)", train: ["Narita Express (N'EX) · N'EX 8 · Narita Airport T1 9:16am → Tokyo 10:17am · Car 4, seats 1A & 1B (big bags in the dial-lock racks in front of you)", "Tokaido Shinkansen Line · Nozomi 27 · Tokyo 11:12am → Kyoto 1:23pm · Car 5, seats 18-D & 18-E (big bags behind the seats)"] },
+          { time: "7:15am", title: "Land at Narita", ticket: "N'EX: Darryl has the QR (JR-EAST email). Collect at the JR machine before boarding", note: "Buy a Welcome Suica card (Samsung can't do mobile Suica), then N'EX to Tokyo and the Nozomi to Kyoto (~3.5–4 hrs)", train: ["Narita Express (N'EX) · N'EX 8 · Narita Airport T1 9:16am → Tokyo 10:17am · Car 4, seats 1A & 1B (big bags in the dial-lock racks in front of you)", "Tokaido Shinkansen Line · Nozomi 27 · Tokyo 11:12am → Kyoto 1:23pm · Car 5, seats 18-D & 18-E (big bags behind the seats)"] },
           { time: "~1:00pm", title: "Drop bags at the Kyoto hotel, nap", note: "Free bag storage. Early check-in from 2pm costs ¥2,000/hr", place: "509 Tsutsumicho, Higashiyama-ku, Kyoto", train: ["Kyoto Subway · Kyoto Stn → Higashiyama · Change at Karasuma Oike to the Tozai Line"] },
           { time: "Evening", title: "Easy dinner near the hotel", note: "Red-eye day, so take it slow" },
         ],
